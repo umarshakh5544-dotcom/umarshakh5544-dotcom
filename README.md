@@ -15,8 +15,8 @@
 
 ### 🚀 Featured Projects
 - **[UMAR AI Chatbot](https://github.com/umarshakh5544-dotcom/my_chatbot)** – An AI-powered conversational chatbot built using Python and Generative AI APIs.
-- **[Computer Vision Projects](https://github.com/umarshakh5544-dotcom/MY_OPENCV_PROJECTS)** – A collection of image processing and real-time computer vision applications using OpenCV.
-- **[Python GUI Applications](https://github.com/umarshakh5544-dotcom/MY_GUI_PROJECTS)** – Desktop GUI tools and utility applications built with Python.
+- **[opencv-vision-projects](https://github.com/umarshakh5544-dotcom/MY_OPENCV_PROJECTS)** – A collection of image processing and real-time computer vision applications using OpenCV.
+- **[python-gui-applications](https://github.com/umarshakh5544-dotcom/MY_GUI_PROJECTS)** – Desktop GUI tools and utility applications built with Python.
 
 ---
 
